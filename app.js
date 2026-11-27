@@ -23,54 +23,70 @@ Päivitys 7.11.2026 (ohjelmaversio 4) — kokonaisuuden viilaus:
 - Pushdown 2 -> 3 sarjaa
 - Pohkeet alkuun (Ala 1 ja 2), vatsat alkuun (Ala 2)
 - Vipunostot + reverse pec deck kaksoissarjana
+Päivitys 27.11.2026 (ohjelmaversio 5) — jalat ylläpidolle, yläkroppa kehitykseen:
+- Jalkaliikkeet 2 sarjaa (vatsat 3), RDL pois (selkä)
+- Olkapäät (vipunostot + reverse pec deck) siirretty jalkapäivien alkuun
+- Yläpäivät lyhenevät noin 6 sarjaa
+- Oikea jalka: 1 jalan ojennus oikea ensin, oikealle 1 lisäsarja
+Päivitys 27.11.2026 (ohjelmaversio 6) — ajankäyttö:
+- Pec deck Ylä 2:sta Ala 2:een, kaksoissarja reverse pec deckin kanssa (sama laite)
+- Ala 2: vipunostot taljassa + vatsarutistus taljassa kaksoissarjana
+- Kaksoissarjat: Scott + pään takaa punnerrus, vasarakääntö + pushdown
+Päivitys 27.11.2026 (ohjelmaversio 7) — pohkeet priorisointiin:
+- UUSI: Pohkeet istuen 3 x 10-15 (Ylä 2 alkuun)
+- Pohkeet seisten 2 -> 3 sarjaa (Ala 1)
+Päivitys 27.11.2026 (ohjelmaversio 8) — volyymin optimointi:
+- Sivuolkapää 6 -> 11: vipunostot 4 + 4, UUSI vipunostot Ylä 1:een 3 x 12-20
+- Rinta 9 -> 11: vinopenkki 3, pec deck 3
+- Selkä 11 -> 13: leuanveto 3, taljasoutu 4
+- Ojentaja 6 -> 8: pään takaa punnerrus 4, pushdown 4
 --------------------------------------------------------- */
 const DEFAULT_PROGRAM = {
 yla1: {
 label: "Ylä 1",
 exercises: [
-{ id: "y1-5", name: "Vipunostot sivuille laitteessa", sets: 3, repMin: 10, repMax: 20, note: "Kaksoissarja reverse pec deckin kanssa — vuorotellen" },
-{ id: "y1-8", name: "Reverse pec deck (takaolkapää)", sets: 3, repMin: 12, repMax: 20, note: "Kaksoissarja vipunostojen kanssa — vuorotellen" },
 { id: "y1-1", name: "Rintapunnerrus istuen laitteessa", sets: 3, repMin: 6, repMax: 8 },
 { id: "y1-2", name: "Ylätalja kapealla otteella", sets: 3, repMin: 6, repMax: 8 },
-{ id: "y1-3", name: "Vinopenkkipunnerrus laitteessa", sets: 2, repMin: 6, repMax: 8 },
-{ id: "y1-9", name: "Istuva taljasoutu leveällä otteella", sets: 3, repMin: 6, repMax: 10, note: "Yläselkä, kyynärpäät ulos. Varalla: Smith-soutu" },
+{ id: "y1-3", name: "Vinopenkkipunnerrus laitteessa", sets: 3, repMin: 6, repMax: 8 },
+{ id: "y1-9", name: "Istuva taljasoutu leveällä otteella", sets: 4, repMin: 6, repMax: 10 },
 { id: "y1-6", name: "Scott hauiskääntö käsipainolla", sets: 3, repMin: 8, repMax: 12 },
-{ id: "y1-7", name: "Pään takaa punnerrus taljassa narulla", sets: 3, repMin: 8, repMax: 12 },
+{ id: "y1-7", name: "Pään takaa punnerrus taljassa narulla", sets: 4, repMin: 8, repMax: 12 },
+{ id: "y1-10", name: "Vipunostot käsipainoilla tai taljassa", sets: 3, repMin: 12, repMax: 20 },
 ],
 },
 ala1: {
 label: "Ala 1",
 exercises: [
+{ id: "y1-5", name: "Vipunostot sivuille laitteessa", sets: 4, repMin: 10, repMax: 20 },
+{ id: "y1-8", name: "Reverse pec deck (takaolkapää)", sets: 3, repMin: 12, repMax: 20 },
 { id: "a1-5", name: "Pohkeet seisten laitteessa", sets: 3, repMin: 8, repMax: 10 },
-{ id: "a1-1", name: "Reisikoukistus maaten", sets: 3, repMin: 8, repMax: 12 },
-{ id: "a1-2", name: "Jalkaprässi jalat alhaalla", sets: 3, repMin: 6, repMax: 8 },
-{ id: "a1-6", name: "RDL (tanko tai Smith)", sets: 2, repMin: 6, repMax: 10, note: "1–2 toistoa varaa, remmit. 3. sarja jos palautuminen riittää" },
-{ id: "a1-4", name: "1 Jalan reisiojennus", sets: 2, repMin: 8, repMax: 12 },
+{ id: "a1-1", name: "Reisikoukistus maaten", sets: 2, repMin: 8, repMax: 12 },
+{ id: "a1-2", name: "Jalkaprässi jalat alhaalla", sets: 2, repMin: 6, repMax: 8 },
+{ id: "a1-4", name: "1 Jalan reisiojennus (oikea ensin, +1 sarja oikealle)", sets: 2, repMin: 8, repMax: 12 },
 ],
 },
 yla2: {
 label: "Ylä 2",
 exercises: [
+{ id: "y2-11", name: "Pohkeet istuen", sets: 3, repMin: 10, repMax: 15 },
 { id: "y2-1", name: "Pystypunnerrus istuen laitteessa", sets: 2, repMin: 6, repMax: 8 },
-{ id: "y2-2", name: "Leuanveto vastaotteella", sets: 2, repMin: 6, repMax: 10, note: "Laite tai lisäpainolla — valitse kerta kohtaisesti kyynärpään mukaan" },
-{ id: "y2-3", name: "Dippi", sets: 2, repMin: 6, repMax: 10, note: "Laite tai lisäpainolla — valitse kerta kohtaisesti kyynärpään mukaan" },
-{ id: "y2-10", name: "Yhden käden käsipainosoutu penkillä", sets: 3, repMin: 8, repMax: 12, note: "Per puoli, remmit" },
-{ id: "y2-7", name: "Rintaflye laitteessa (pec deck)", sets: 2, repMin: 10, repMax: 15 },
-{ id: "y2-8", name: "Vipunostot taljassa", sets: 3, repMin: 10, repMax: 20, note: "Talja tai laite. Kaksoissarja reverse pec deckin kanssa" },
-{ id: "y2-9", name: "Reverse pec deck (takaolkapää)", sets: 3, repMin: 12, repMax: 20, note: "Kaksoissarja vipunostojen kanssa — vuorotellen" },
+{ id: "y2-2", name: "Leuanveto vastaotteella", sets: 3, repMin: 6, repMax: 10 },
+{ id: "y2-3", name: "Dippi", sets: 2, repMin: 6, repMax: 10 },
+{ id: "y2-10", name: "Yhden käden käsipainosoutu penkillä", sets: 3, repMin: 8, repMax: 12 },
 { id: "y2-5", name: "Hammerkääntö narulla taljassa", sets: 3, repMin: 8, repMax: 12 },
-{ id: "y2-6", name: "Pushdown taljassa tangolla", sets: 3, repMin: 8, repMax: 12 },
+{ id: "y2-6", name: "Pushdown taljassa tangolla", sets: 4, repMin: 8, repMax: 12 },
 ],
 },
 ala2: {
 label: "Ala 2",
 exercises: [
+{ id: "y2-7", name: "Rintaflye laitteessa (pec deck)", sets: 3, repMin: 10, repMax: 15 },
+{ id: "y2-9", name: "Reverse pec deck (takaolkapää)", sets: 3, repMin: 12, repMax: 20 },
+{ id: "y2-8", name: "Vipunostot taljassa", sets: 4, repMin: 10, repMax: 20 },
 { id: "a2-6", name: "Vatsarutistus taljassa", sets: 3, repMin: 8, repMax: 12 },
-{ id: "a2-5", name: "Pohkeet seisten laitteessa", sets: 3, repMin: 6, repMax: 8 },
-{ id: "a2-1", name: "Reisikoukistus istuen", sets: 3, repMin: 8, repMax: 12 },
-{ id: "a2-2", name: "Hack kyykky", sets: 3, repMin: 6, repMax: 8 },
-{ id: "a2-7", name: "Abduktori (lonkan loitonnus)", sets: 3, repMin: 10, repMax: 15, note: "Ylävartalo hieman eteen, hallittu lasku" },
-{ id: "a2-4", name: "Reisiojennus laitteessa", sets: 2, repMin: 8, repMax: 12 },
+{ id: "a2-2", name: "Hack kyykky", sets: 2, repMin: 6, repMax: 8 },
+{ id: "a2-1", name: "Reisikoukistus istuen", sets: 2, repMin: 8, repMax: 12 },
+{ id: "a2-7", name: "Abduktori (lonkan loitonnus)", sets: 2, repMin: 10, repMax: 15 },
 ],
 },
 };
@@ -79,12 +95,12 @@ const DAY_ORDER = ["yla1", "ala1", "yla2", "ala2"];
 const LOG_KEY = "training-log-v1";
 const PROGRAM_KEY = "custom-program-v1";
 const PROGRAM_VERSION_KEY = "program-version";
-const PROGRAM_VERSION = 4;
-const MIGRATED_DAYS = { 2: ["yla1", "yla2"], 3: ["yla1", "yla2"], 4: ["yla1", "ala1", "yla2", "ala2"] };
+const PROGRAM_VERSION = 8;
+const MIGRATED_DAYS = { 2: ["yla1", "yla2"], 3: ["yla1", "yla2"], 4: ["yla1", "ala1", "yla2", "ala2"], 5: ["yla1", "ala1", "yla2", "ala2"], 6: ["yla2", "ala2"], 7: ["yla2", "ala1"], 8: ["yla1", "ala1", "yla2", "ala2"] };
 /* Oletusohjelmasta poistetut liikkeet — ei siirretä omiin liikkeisiin (historia säilyy) */
-const REMOVED_IDS = { 4: ["y1-4", "y2-4", "a1-3", "a2-3"] };
+const REMOVED_IDS = { 4: ["y1-4", "y2-4", "a1-3", "a2-3"], 5: ["a1-6", "a1-3", "a2-3", "a2-4", "a2-5"] };
 /* Kentät, jotka pakotetaan oletuksesta tietyssä versiossa (sarjat pakotetaan aina) */
-const FORCED_FIELDS = { 3: { "y1-5": ["repMin", "repMax"] }, 4: { "y1-5": ["note"], "y1-8": ["note"], "y2-8": ["note"], "y2-9": ["note"] } };
+const FORCED_FIELDS = { 3: { "y1-5": ["repMin", "repMax"] }, 5: { "a1-4": ["name"] } };
 
 const todayStr = () =>
 new Date().toLocaleDateString("fi-FI", { day: "2-digit", month: "2-digit", year: "numeric" });
@@ -129,28 +145,41 @@ stored = Number(localStorage.getItem(PROGRAM_VERSION_KEY)) || 1;
 if (stored >= PROGRAM_VERSION) return;
 
 if (customProgram) {
+const days = new Set();
+const removed = new Set();
+const forcedById = {};
 for (let v = stored + 1; v <= PROGRAM_VERSION; v++) {
-(MIGRATED_DAYS[v] || []).forEach((dayKey) => {
-const custom = (customProgram[dayKey] && customProgram[dayKey].exercises) || [];
+(MIGRATED_DAYS[v] || []).forEach((d) => days.add(d));
+(REMOVED_IDS[v] || []).forEach((id) => removed.add(id));
+Object.entries(FORCED_FIELDS[v] || {}).forEach(([id, fields]) => {
+forcedById[id] = [...(forcedById[id] || []), ...fields];
+});
+}
+/* Omat muokkaukset haetaan kaikista päivistä, koska liike voi siirtyä päivältä toiselle */
 const byId = {};
-custom.forEach((ex) => (byId[ex.id] = ex));
-const defaults = DEFAULT_PROGRAM[dayKey].exercises;
-const defaultIds = new Set(defaults.map((ex) => ex.id));
-const merged = defaults.map((def) => {
+Object.values(customProgram).forEach((day) =>
+((day && day.exercises) || []).forEach((ex) => (byId[ex.id] = ex))
+);
+const allDefaultIds = new Set();
+Object.values(DEFAULT_PROGRAM).forEach((day) => day.exercises.forEach((ex) => allDefaultIds.add(ex.id)));
+
+days.forEach((dayKey) => {
+const custom = (customProgram[dayKey] && customProgram[dayKey].exercises) || [];
+const merged = DEFAULT_PROGRAM[dayKey].exercises.map((def) => {
 const own = byId[def.id];
 if (!own) return { ...def };
 const forced = { sets: def.sets };
-((FORCED_FIELDS[v] || {})[def.id] || []).forEach((f) => (forced[f] = def[f]));
+(forcedById[def.id] || []).forEach((f) => (forced[f] = def[f]));
 return { ...def, ...own, ...forced };
 });
-const removed = new Set(REMOVED_IDS[v] || []);
-custom.filter((ex) => !defaultIds.has(ex.id) && !removed.has(ex.id)).forEach((ex) => merged.push(ex));
+custom
+.filter((ex) => !allDefaultIds.has(ex.id) && !removed.has(ex.id))
+.forEach((ex) => merged.push(ex));
 customProgram[dayKey] = {
 label: (customProgram[dayKey] && customProgram[dayKey].label) || DEFAULT_PROGRAM[dayKey].label,
 exercises: merged,
 };
 });
-}
 persistProgram();
 }
 try {
